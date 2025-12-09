@@ -1,0 +1,63 @@
+# robots.txt para 1Way Seguros
+
+# Permitir todos os bots em todas as páginas principais
+User-agent: *
+Allow: /
+Allow: /sobre
+Allow: /servicos
+Allow: /contato
+Allow: /todos-seguros
+Allow: /seguro/
+Allow: /politica-privacidade
+
+# Bloquear acesso a arquivos e pastas técnicas
+Disallow: /admin/
+Disallow: /_nuxt/
+Disallow: /api/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /dist/
+Disallow: /build/
+Disallow: *.json$
+Disallow: *.map$
+Disallow: /temp/
+Disallow: /cache/
+
+# Permitir arquivos importantes para SEO
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+Allow: /*.ico$
+
+# Localização do sitemap
+Sitemap: https://www.1wayseguros.com.br/sitemap.xml
+
+# Configurações específicas para bots principais
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Bloquear bots maliciosos conhecidos
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
